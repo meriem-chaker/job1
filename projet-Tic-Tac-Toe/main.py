@@ -1,3 +1,5 @@
+# Modification de test pour le commit
+
 # ---- TIC TAC TOE AVEC IA SIMPLE ----
 
 # Création d’un plateau vide
